@@ -4,14 +4,14 @@ DevOps course lab — a GitHub Pages site whose homepage is this README, with an
 
 ## Recent activity
 <!--START_SECTION:activity-->
-1. 🔎 Created PR #27 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/27#pullrequestreview-6095001618)
-2. 🔎 Created PR #27 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/27#pullrequestreview-6094998650)
-3. 🗣 Commented on a review of PR #27 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/27#pullrequestreviewcomment-4724930700)
-4. 🔎 Created PR #27 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/27#pullrequestreview-6094993813)
-5. 🗣 Commented on a review of PR #27 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/27#pullrequestreviewcomment-4724928340)
-6. 🗣 Commented on a review of PR #27 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/27#pullrequestreviewcomment-4719167548)
-7. 🔎 Created PR #27 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/27#pullrequestreview-6087872361)
-8. 🔎 Updated PR #27 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/27#pullrequestreview-6087872361)
-9. 🗣 Commented on a review of PR #27 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/27#pullrequestreviewcomment-4719180295)
-10. 📥 Opened PR #28 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/28)
+1. 🎉 Created a new branch ops/killswitch-scenarios in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/tree/ops/killswitch-scenarios)
+2. 🔎 Created PR #27 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/27#pullrequestreview-6095001618)
+3. 🔎 Created PR #27 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/27#pullrequestreview-6094998650)
+4. 🗣 Commented on a review of PR #27 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/27#pullrequestreviewcomment-4724930700)
+5. 🔎 Created PR #27 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/27#pullrequestreview-6094993813)
+6. 🗣 Commented on a review of PR #27 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/27#pullrequestreviewcomment-4724928340)
+7. 🗣 Commented on a review of PR #27 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/27#pullrequestreviewcomment-4719167548)
+8. 🔎 Created PR #27 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/27#pullrequestreview-6087872361)
+9. 🔎 Updated PR #27 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/27#pullrequestreview-6087872361)
+10. 🗣 Commented on a review of PR #27 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/27#pullrequestreviewcomment-4719180295)
 <!--END_SECTION:activity-->
