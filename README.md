@@ -4,14 +4,14 @@ DevOps course lab — a GitHub Pages site whose homepage is this README, with an
 
 ## Recent activity
 <!--START_SECTION:activity-->
-1. 🔎 Created PR #38 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/38#pullrequestreview-6210621938)
-2. 🔎 Updated PR #38 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/38#pullrequestreview-6207151637)
-3. 📝 Committed to main in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/commit/2499a23f201868eda8c717fceb0024f0dc58b2fb)
-4. 🆕 Opened issue #41 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/issues/41)
-5. 👤 Assigned issue #41 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/issues/41)
-6. 🔀 Merged PR #37 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/37)
-7. ❌ Closed issue #32 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/issues/32)
-8. 🗣 Commented on PR #37 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/issues/37#issuecomment-7448540653)
-9. 🔎 Created PR #38 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/38#pullrequestreview-6207151637)
-10. 📥 Opened PR #37 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/37)
+1. 🎉 Created a new branch ops/41-review-followup in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/tree/ops/41-review-followup)
+2. 📥 Opened PR #80 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/80)
+3. 📥 Opened PR #79 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/79)
+4. 🔎 Created PR #38 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/38#pullrequestreview-6210621938)
+5. 🔎 Updated PR #38 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/38#pullrequestreview-6207151637)
+6. 📝 Committed to main in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/commit/2499a23f201868eda8c717fceb0024f0dc58b2fb)
+7. 🆕 Opened issue #41 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/issues/41)
+8. 👤 Assigned issue #41 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/issues/41)
+9. 🔀 Merged PR #37 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/37)
+10. ❌ Closed issue #32 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/issues/32)
 <!--END_SECTION:activity-->
